@@ -1,0 +1,272 @@
+/* HelpButton Styles */
+
+/* Floating help button */
+.help-button {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 100;
+
+    /* Reset */
+    border: none;
+    background: rgba(0, 217, 255, 0.2);
+    backdrop-filter: blur(10px);
+
+    /* Appearance */
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    cursor: pointer;
+
+    /* Content */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #00D9FF;
+
+    /* Border glow */
+    border: 2px solid rgba(0, 217, 255, 0.4);
+    box-shadow: 0 4px 20px rgba(0, 217, 255, 0.3);
+
+    transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.help-button:hover {
+    background: rgba(0, 217, 255, 0.3);
+    border-color: rgba(0, 217, 255, 0.6);
+}
+
+.help-button:focus {
+    outline: 2px solid #00D9FF;
+    outline-offset: 2px;
+}
+
+/* Modal backdrop */
+.help-modal__backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.75);
+    backdrop-filter: blur(4px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    padding: 20px;
+}
+
+/* Modal container */
+.help-modal {
+    position: relative;
+    width: 100%;
+    max-width: 420px;
+    max-height: 85vh;
+    overflow-y: auto;
+
+    background: linear-gradient(160deg,
+            rgba(20, 35, 55, 0.98) 0%,
+            rgba(10, 20, 35, 0.99) 100%);
+    border-radius: 16px;
+    border: 1px solid rgba(0, 217, 255, 0.2);
+    box-shadow:
+        0 25px 50px -12px rgba(0, 0, 0, 0.6),
+        0 0 40px rgba(0, 217, 255, 0.1);
+
+    padding: 24px;
+}
+
+/* Close button */
+.help-modal__close {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+
+    background: rgba(255, 255, 255, 0.1);
+    border: none;
+    padding: 8px;
+    border-radius: 50%;
+    cursor: pointer;
+    color: rgba(255, 255, 255, 0.7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.help-modal__close:hover {
+    background: rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+}
+
+/* Title */
+.help-modal__title {
+    font-size: 22px;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 0 0 20px;
+    padding-right: 36px;
+}
+
+/* Sections */
+.help-modal__section {
+    margin-bottom: 24px;
+}
+
+.help-modal__section-title {
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: rgba(0, 217, 255, 0.8);
+    margin: 0 0 12px;
+}
+
+/* Instructions list */
+.help-modal__instructions {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.help-modal__instruction {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.help-modal__instruction-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    color: #00D9FF;
+    flex-shrink: 0;
+}
+
+/* Legend list */
+.help-modal__legend {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.help-modal__legend-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 10px 12px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 8px;
+    border-left: 3px solid var(--legend-color, #ffffff);
+    transition: background 0.2s ease;
+}
+
+.help-modal__legend-item:hover {
+    background: rgba(255, 255, 255, 0.08);
+}
+
+/* Legend severity colors */
+.help-modal__legend-item--historical {
+    --legend-color: #6495ED;
+}
+
+.help-modal__legend-item--urban-legend {
+    --legend-color: #8A2BE2;
+}
+
+.help-modal__legend-item--social {
+    --legend-color: #FFA500;
+}
+
+.help-modal__legend-item--conspiracy {
+    --legend-color: #DC143C;
+}
+
+.help-modal__legend-item--paranormal {
+    --legend-color: #4B0082;
+}
+
+.help-modal__legend-item--crime {
+    --legend-color: #FF4444;
+}
+
+.help-modal__legend-item--celebrity {
+    --legend-color: #FFD700;
+}
+
+.help-modal__legend-item--esoteric {
+    --legend-color: #FF6B35;
+}
+
+.help-modal__legend-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    color: var(--legend-color, #ffffff);
+    flex-shrink: 0;
+}
+
+.help-modal__legend-content {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.help-modal__legend-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.help-modal__legend-description {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.6);
+    line-height: 1.4;
+}
+
+/* Footer note */
+.help-modal__note {
+    font-size: 13px;
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.5);
+    text-align: center;
+    margin: 0;
+    padding-top: 16px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .help-button {
+        bottom: 16px;
+        right: 16px;
+        width: 44px;
+        height: 44px;
+    }
+
+    .help-modal {
+        padding: 20px;
+        max-height: 90vh;
+    }
+
+    .help-modal__title {
+        font-size: 20px;
+    }
+}

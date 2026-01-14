@@ -1,0 +1,36 @@
+/* IcebergCanvas Styles */
+/* Main container for the iceberg visualization */
+
+.iceberg-canvas {
+    position: relative;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    min-height: 200vh;
+    /* Tall for scrolling */
+}
+
+/* Background iceberg image */
+.iceberg-canvas__image {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    object-fit: contain;
+    pointer-events: none;
+    opacity: 0.9;
+    z-index: 0;
+}
+
+/* Items container - relative to canvas for absolute positioning */
+.iceberg-canvas__items {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}

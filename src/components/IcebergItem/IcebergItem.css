@@ -1,0 +1,164 @@
+/* IcebergItem Styles */
+/* Interactive bubble/point component */
+
+.iceberg-item {
+    /* Reset button styles */
+    border: none;
+    background: none;
+    padding: 0;
+    cursor: pointer;
+
+    /* Bubble appearance */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--item-bg, rgba(255, 255, 255, 0.2));
+    backdrop-filter: blur(8px);
+    border: 2px solid var(--item-border, rgba(255, 255, 255, 0.3));
+
+    /* Positioning context for pulse and tooltip */
+    position: absolute;
+    z-index: 10;
+}
+
+.iceberg-item:focus {
+    outline: 2px solid var(--color-focus, #00D9FF);
+    outline-offset: 2px;
+}
+
+/* Severity color variations */
+.iceberg-item--historical {
+    --item-bg: rgba(100, 149, 237, 0.3);
+    --item-border: rgba(100, 149, 237, 0.6);
+    --item-color: #6495ED;
+}
+
+.iceberg-item--urban-legend {
+    --item-bg: rgba(138, 43, 226, 0.3);
+    --item-border: rgba(138, 43, 226, 0.6);
+    --item-color: #8A2BE2;
+}
+
+.iceberg-item--social {
+    --item-bg: rgba(255, 165, 0, 0.3);
+    --item-border: rgba(255, 165, 0, 0.6);
+    --item-color: #FFA500;
+}
+
+.iceberg-item--conspiracy {
+    --item-bg: rgba(220, 20, 60, 0.3);
+    --item-border: rgba(220, 20, 60, 0.6);
+    --item-color: #DC143C;
+}
+
+.iceberg-item--paranormal {
+    --item-bg: rgba(75, 0, 130, 0.3);
+    --item-border: rgba(75, 0, 130, 0.6);
+    --item-color: #4B0082;
+}
+
+.iceberg-item--crime {
+    --item-bg: rgba(255, 68, 68, 0.3);
+    --item-border: rgba(255, 68, 68, 0.6);
+    --item-color: #FF4444;
+}
+
+.iceberg-item--celebrity {
+    --item-bg: rgba(255, 215, 0, 0.3);
+    --item-border: rgba(255, 215, 0, 0.6);
+    --item-color: #FFD700;
+}
+
+.iceberg-item--esoteric {
+    --item-bg: rgba(255, 107, 53, 0.3);
+    --item-border: rgba(255, 107, 53, 0.6);
+    --item-color: #FF6B35;
+}
+
+.iceberg-item--historical-conspiracy {
+    --item-bg: rgba(70, 130, 180, 0.3);
+    --item-border: rgba(70, 130, 180, 0.6);
+    --item-color: #4682B4;
+}
+
+.iceberg-item--conspiracy-red {
+    --item-bg: rgba(139, 0, 0, 0.4);
+    --item-border: rgba(139, 0, 0, 0.7);
+    --item-color: #8B0000;
+}
+
+/* Pulse glow effect */
+.iceberg-item__pulse {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background: var(--item-color, rgba(255, 255, 255, 0.3));
+    z-index: -1;
+}
+
+/* Icon container */
+.iceberg-item__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--item-color, #ffffff);
+    z-index: 1;
+}
+
+/* Tooltip */
+.iceberg-item__tooltip {
+    position: absolute;
+    bottom: calc(100% + 10px);
+    left: 50%;
+    transform: translateX(-50%);
+
+    /* Appearance */
+    background: rgba(0, 0, 0, 0.85);
+    color: #ffffff;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 500;
+    white-space: nowrap;
+
+    /* Hidden by default */
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.2s ease, visibility 0.2s ease;
+
+    /* Arrow */
+    &::after {
+        content: '';
+        position: absolute;
+        top: 100%;
+        left: 50%;
+        transform: translateX(-50%);
+        border: 6px solid transparent;
+        border-top-color: rgba(0, 0, 0, 0.85);
+    }
+}
+
+.iceberg-item:hover .iceberg-item__tooltip {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .iceberg-item {
+        width: 32px;
+        height: 32px;
+    }
+
+    .iceberg-item__icon svg {
+        width: 14px;
+        height: 14px;
+    }
+}

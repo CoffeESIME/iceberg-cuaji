@@ -1,0 +1,262 @@
+[
+    {
+        "tier": 1,
+        "tierName": "La Superficie (Lo que todos ven)",
+        "items": [
+            {
+                "id": "minas-santa-fe",
+                "title": "Minas en Santa Fe",
+                "x": 50,
+                "y": 5,
+                "severity": "historical",
+                "content": {
+                    "description": "Antes de ser la zona de corporativos, Santa Fe era una zona de minas de arena, lo que explica la geografía actual de barrancas.",
+                    "imageUrl": "https://placehold.co/600x400?text=Minas+Santa+Fe",
+                    "source": "Archivo General de la Nación"
+                },
+                "stats": {
+                    "votes": 120,
+                    "views": 450
+                }
+            },
+            {
+                "id": "bruja-de-la-papa",
+                "title": "Bruja de la Papa",
+                "x": 85,
+                "y": 8,
+                "severity": "urban-legend",
+                "content": {
+                    "description": "Leyenda local sobre una supuesta bruja que aparecía cerca de la zona de cultivos. (Texto pendiente de validación comunitaria).",
+                    "imageUrl": "https://placehold.co/600x400?text=Bruja+Papa",
+                    "source": "Testimonio vecinal"
+                },
+                "stats": {
+                    "votes": 45,
+                    "views": 112
+                }
+            },
+            {
+                "id": "campales-secundarias",
+                "title": "Campales entre Secundarias",
+                "x": 15,
+                "y": 6,
+                "severity": "social",
+                "content": {
+                    "description": "Las peleas legendarias a la salida de las escuelas técnicas y diurnas de la zona en los años 90 y 2000.",
+                    "imageUrl": "https://placehold.co/600x400?text=Campales",
+                    "source": "Memoria Colectiva"
+                },
+                "stats": {
+                    "votes": 300,
+                    "views": 890
+                }
+            }
+        ]
+    },
+    {
+        "tier": 2,
+        "tierName": "Punta del Iceberg (Curiosidades)",
+        "items": [
+            {
+                "id": "los-claudios",
+                "title": "Los Claudios",
+                "x": 48,
+                "y": 18,
+                "severity": "crime",
+                "content": {
+                    "description": "Grupo de choque famoso en la delegación, vinculados a temas políticos y control de comercio.",
+                    "imageUrl": "https://placehold.co/600x400?text=Los+Claudios",
+                    "source": "Notas periodísticas 2015"
+                },
+                "stats": {
+                    "votes": 210,
+                    "views": 600
+                }
+            },
+            {
+                "id": "duende-walmart",
+                "title": "Duende del Walmart",
+                "x": 10,
+                "y": 22,
+                "severity": "paranormal",
+                "content": {
+                    "description": "Video viral o rumor sobre un avistamiento de un ser pequeño en los pasillos o bodega del Walmart del Yaqui/Vista Hermosa.",
+                    "imageUrl": "https://placehold.co/600x400?text=Duende+Walmart",
+                    "source": "YouTube / TikTok"
+                },
+                "stats": {
+                    "votes": 500,
+                    "views": 1200
+                }
+            },
+            {
+                "id": "km-31",
+                "title": "Km 31",
+                "x": 90,
+                "y": 25,
+                "severity": "paranormal",
+                "content": {
+                    "description": "Famoso punto en la carretera México-Toluca asociado a apariciones de niños y accidentes inexplicables. Inspiró una película.",
+                    "imageUrl": "https://placehold.co/600x400?text=KM+31",
+                    "source": "Cine Mexicano / Leyenda"
+                },
+                "stats": {
+                    "votes": 800,
+                    "views": 5000
+                }
+            }
+        ]
+    },
+    {
+        "tier": 3,
+        "tierName": "Aguas Someras (Misterios)",
+        "items": [
+            {
+                "id": "jaime-maussan-la-venta",
+                "title": "Jaime Maussan vive en La Venta",
+                "x": 80,
+                "y": 35,
+                "severity": "celebrity",
+                "content": {
+                    "description": "Se dice que el famoso ufólogo tiene su residencia ecológica dentro de los bosques de la zona de La Venta.",
+                    "imageUrl": "https://placehold.co/600x400?text=Maussan",
+                    "source": "Vecinos de La Venta"
+                },
+                "stats": {
+                    "votes": 150,
+                    "views": 400
+                }
+            },
+            {
+                "id": "carcel-san-mateo",
+                "title": "Cárcel de San Mateo",
+                "x": 12,
+                "y": 38,
+                "severity": "historical",
+                "content": {
+                    "description": "Antiguas instalaciones o separos que existían en el pueblo de San Mateo Tlaltenango.",
+                    "imageUrl": "https://placehold.co/600x400?text=Carcel+San+Mateo",
+                    "source": "Cronista Municipal"
+                },
+                "stats": {
+                    "votes": 80,
+                    "views": 200
+                }
+            }
+        ]
+    },
+    {
+        "tier": 4,
+        "tierName": "Aguas Profundas (Secretos)",
+        "items": [
+            {
+                "id": "miguel-hidalgo-independencia",
+                "title": "Miguel Hidalgo terminó la independencia en Cuajimalpa",
+                "x": 25,
+                "y": 50,
+                "severity": "historical-conspiracy",
+                "content": {
+                    "description": "Teoría que sugiere que tras la Batalla del Monte de las Cruces, la decisión de no tomar la CDMX cambió la historia desde este punto geográfico.",
+                    "imageUrl": "https://placehold.co/600x400?text=Hidalgo+Cuajimalpa",
+                    "source": "Libros de historia local"
+                },
+                "stats": {
+                    "votes": 95,
+                    "views": 310
+                }
+            },
+            {
+                "id": "robo-agua-santa-fe",
+                "title": "Robo de agua de manantiales para Santa Fe",
+                "x": 60,
+                "y": 55,
+                "severity": "social",
+                "content": {
+                    "description": "Conflicto socioambiental sobre cómo el desarrollo de la ciudad Santa Fe drenó los recursos hídricos de los pueblos originarios.",
+                    "imageUrl": "https://placehold.co/600x400?text=Manantiales",
+                    "source": "Denuncias ciudadanas"
+                },
+                "stats": {
+                    "votes": 350,
+                    "views": 900
+                }
+            }
+        ]
+    },
+    {
+        "tier": 5,
+        "tierName": "Zona Abisal (Oscuridad)",
+        "items": [
+            {
+                "id": "logia-masonica-desierto",
+                "title": "Logia masónica en el Convento del Desierto",
+                "x": 45,
+                "y": 70,
+                "severity": "conspiracy",
+                "content": {
+                    "description": "Rumores sobre reuniones secretas de logias de poder dentro del Ex Convento del Desierto de los Leones por las noches.",
+                    "imageUrl": "https://placehold.co/600x400?text=Logia+Desierto",
+                    "source": "Guardabosques anónimos"
+                },
+                "stats": {
+                    "votes": 180,
+                    "views": 750
+                }
+            },
+            {
+                "id": "cuevas-magicas-zentlapatl",
+                "title": "Cuevas mágicas de Zentlapatl",
+                "x": 80,
+                "y": 72,
+                "severity": "paranormal",
+                "content": {
+                    "description": "Formaciones rocosas en San Pablo Chimalpa/Zentlapatl donde supuestamente se pierde la noción del tiempo o se hacen pactos.",
+                    "imageUrl": "https://placehold.co/600x400?text=Cuevas+Zentlapatl",
+                    "source": "Tradición oral"
+                },
+                "stats": {
+                    "votes": 90,
+                    "views": 330
+                }
+            }
+        ]
+    },
+    {
+        "tier": 6,
+        "tierName": "El Fondo (Lo Prohibido)",
+        "items": [
+            {
+                "id": "ritos-prehispanicos-chimalpa",
+                "title": "Ritos prehispánicos en el cerro de Chimalpa",
+                "x": 20,
+                "y": 85,
+                "severity": "esoteric",
+                "content": {
+                    "description": "Avistamientos de ceremonias con fuego en los 80s y 90s en las zonas altas del cerro.",
+                    "imageUrl": "https://placehold.co/600x400?text=Ritos+Cerro",
+                    "source": "Anónimo"
+                },
+                "stats": {
+                    "votes": 60,
+                    "views": 250
+                }
+            },
+            {
+                "id": "plan-2030-pueblos",
+                "title": "Plan de reordenamiento y desaparición de pueblos 2030",
+                "x": 30,
+                "y": 92,
+                "severity": "conspiracy-red",
+                "content": {
+                    "description": "Teoría sobre un plan gubernamental/empresarial para gentrificar completamente la zona y eliminar la figura de pueblos originarios.",
+                    "imageUrl": "https://placehold.co/600x400?text=Plan+2030",
+                    "source": "Foros de discusión"
+                },
+                "stats": {
+                    "votes": 500,
+                    "views": 2000
+                }
+            }
+        ]
+    }
+]

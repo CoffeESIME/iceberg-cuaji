@@ -1,0 +1,69 @@
+/* DepthBackground Styles */
+/* Gradient background from sky to deep ocean abyss */
+
+.depth-background {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Base layer styles */
+.depth-layer {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  pointer-events: none;
+}
+
+/* Sky gradient - top of the iceberg */
+.depth-layer--sky {
+  top: 0;
+  height: 15%;
+  background: linear-gradient(
+    180deg,
+    var(--color-sky-top, #87CEEB) 0%,
+    var(--color-sky-bottom, #B0E0E6) 100%
+  );
+}
+
+/* Water surface - where ice meets water */
+.depth-layer--surface {
+  top: 15%;
+  height: 25%;
+  background: linear-gradient(
+    180deg,
+    var(--color-water-surface, #4A90A4) 0%,
+    var(--color-water-mid, #2E5A6B) 100%
+  );
+}
+
+/* Deep water layer */
+.depth-layer--deep {
+  top: 40%;
+  height: 30%;
+  background: linear-gradient(
+    180deg,
+    var(--color-water-deep, #1A3A4A) 0%,
+    var(--color-water-darker, #0D2633) 100%
+  );
+}
+
+/* Abyss layer - deepest darkness */
+.depth-layer--abyss {
+  top: 70%;
+  height: 30%;
+  background: linear-gradient(
+    180deg,
+    var(--color-abyss-start, #061219) 0%,
+    var(--color-abyss-end, #000000) 100%
+  );
+}
+
+/* Content container */
+.depth-content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  min-height: 100vh;
+}

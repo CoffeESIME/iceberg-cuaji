@@ -1,0 +1,198 @@
+/* InfoModal Styles */
+/* Modal for displaying item details */
+
+.info-modal__backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(4px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    padding: 20px;
+}
+
+.info-modal {
+    position: relative;
+    width: 100%;
+    max-width: 500px;
+    max-height: 90vh;
+    overflow-y: auto;
+
+    /* Appearance */
+    background: linear-gradient(145deg,
+            rgba(30, 40, 60, 0.95) 0%,
+            rgba(15, 25, 40, 0.98) 100%);
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
+
+/* Close button */
+.info-modal__close {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+
+    /* Reset button */
+    background: rgba(255, 255, 255, 0.1);
+    border: none;
+    padding: 8px;
+    border-radius: 50%;
+    cursor: pointer;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s ease;
+    z-index: 10;
+}
+
+.info-modal__close:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.info-modal__close:focus {
+    outline: 2px solid var(--color-focus, #00D9FF);
+    outline-offset: 2px;
+}
+
+/* Header */
+.info-modal__header {
+    padding: 24px 24px 16px;
+}
+
+.info-modal__tier {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--modal-accent, #00D9FF);
+    opacity: 0.8;
+    margin-bottom: 8px;
+}
+
+.info-modal__title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 0;
+    line-height: 1.3;
+}
+
+/* Severity accent colors */
+.info-modal--historical {
+    --modal-accent: #6495ED;
+}
+
+.info-modal--urban-legend {
+    --modal-accent: #8A2BE2;
+}
+
+.info-modal--social {
+    --modal-accent: #FFA500;
+}
+
+.info-modal--conspiracy {
+    --modal-accent: #DC143C;
+}
+
+.info-modal--paranormal {
+    --modal-accent: #4B0082;
+}
+
+.info-modal--crime {
+    --modal-accent: #FF4444;
+}
+
+.info-modal--celebrity {
+    --modal-accent: #FFD700;
+}
+
+.info-modal--esoteric {
+    --modal-accent: #FF6B35;
+}
+
+.info-modal--historical-conspiracy {
+    --modal-accent: #4682B4;
+}
+
+.info-modal--conspiracy-red {
+    --modal-accent: #8B0000;
+}
+
+/* Image */
+.info-modal__image-container {
+    width: 100%;
+    padding: 0 24px;
+}
+
+.info-modal__image {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+/* Body */
+.info-modal__body {
+    padding: 16px 24px;
+}
+
+.info-modal__description {
+    font-size: 15px;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.85);
+    margin: 0 0 16px;
+}
+
+.info-modal__source {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.5);
+    margin: 0;
+}
+
+/* Footer */
+.info-modal__footer {
+    display: flex;
+    gap: 24px;
+    padding: 16px 24px 24px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    margin-top: 8px;
+}
+
+.info-modal__stat {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.info-modal__stat svg {
+    color: var(--modal-accent, #00D9FF);
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .info-modal {
+        max-width: 100%;
+        border-radius: 12px;
+    }
+
+    .info-modal__title {
+        font-size: 20px;
+    }
+
+    .info-modal__description {
+        font-size: 14px;
+    }
+}

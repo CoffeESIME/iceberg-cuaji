@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 800" width="400" height="800">
+  <defs>
+    <!-- Gradients -->
+    <linearGradient id="skyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#87CEEB;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#B0E0E6;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="waterGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#4A90A4;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#1A3A4A;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#000000;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="iceTop" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E0F7FA;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="iceUnder" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#80DEEA;stop-opacity:0.9" />
+      <stop offset="30%" style="stop-color:#26C6DA;stop-opacity:0.7" />
+      <stop offset="60%" style="stop-color:#00838F;stop-opacity:0.5" />
+      <stop offset="100%" style="stop-color:#004D40;stop-opacity:0.3" />
+    </linearGradient>
+    
+    <!-- Filter for glow effect -->
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background layers -->
+  <rect x="0" y="0" width="400" height="120" fill="url(#skyGradient)" />
+  <rect x="0" y="120" width="400" height="680" fill="url(#waterGradient)" />
+  
+  <!-- Water line (horizon) -->
+  <line x1="0" y1="120" x2="400" y2="120" stroke="rgba(255,255,255,0.3)" stroke-width="2" />
+  
+  <!-- Iceberg - Above water (tip) -->
+  <polygon 
+    points="200,20 280,115 120,115" 
+    fill="url(#iceTop)" 
+    stroke="rgba(255,255,255,0.5)"
+    stroke-width="1"
+    filter="url(#glow)"
+  />
+  
+  <!-- Iceberg - Below water (massive part) -->
+  <polygon 
+    points="120,120 280,120 340,200 360,350 320,500 280,650 200,750 120,650 80,500 60,350 80,200" 
+    fill="url(#iceUnder)" 
+    stroke="rgba(128,222,234,0.3)"
+    stroke-width="1"
+  />
+  
+  <!-- Ice texture lines -->
+  <g stroke="rgba(255,255,255,0.1)" stroke-width="1" fill="none">
+    <path d="M200,120 L200,750" />
+    <path d="M120,120 L80,500" />
+    <path d="M280,120 L320,500" />
+    <path d="M150,200 L180,600" />
+    <path d="M250,200 L220,600" />
+  </g>
+  
+  <!-- Subtle bubbles -->
+  <g fill="rgba(255,255,255,0.1)">
+    <circle cx="100" cy="180" r="3" />
+    <circle cx="320" cy="250" r="4" />
+    <circle cx="80" cy="400" r="3" />
+    <circle cx="340" cy="450" r="2" />
+    <circle cx="150" cy="550" r="3" />
+    <circle cx="270" cy="600" r="4" />
+  </g>
+</svg>
